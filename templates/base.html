@@ -19,6 +19,15 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='vendor/remixicon/remixicon.css') }}" />
     <link rel="stylesheet" href="{{ url_for('static', filename='css/site.css') }}" />
     {% block head %}{% endblock %}
+    <!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYVS9S4NQ9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYVS9S4NQ9');
+</script>
+<!-- End Google Analytics -->
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
